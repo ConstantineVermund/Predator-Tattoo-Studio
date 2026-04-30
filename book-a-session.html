@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Session | Predator Tattoo Studio</title>
+  <meta name="description" content="Luxury custom tattooing, private appointments, clear quotes, and work built to stay sharp.">
+  <link rel="icon" href="assets/images/favicon.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <link rel="preload" href="assets/css/style.css" as="style">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="predator-body">
+<a class="skip-link" href="#site-content">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="nav-shell">
+    <a class="brand" href="index.html" aria-label="Predator Tattoo Studio home">
+      <img src="assets/images/predator-logo.png" alt="Predator Tattoo Studio" width="380" height="130">
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="primary-menu-wrap" aria-expanded="false" data-menu-toggle>
+      <span></span><span></span><span></span><b>Menu</b>
+    </button>
+    <nav class="primary-nav" id="primary-menu-wrap" aria-label="Primary navigation" data-menu>
+      <ul id="primary-menu" class="menu"><li class=""><a href="index.html">Home</a></li><li class=""><a href="services.html">Services</a></li><li class=""><a href="work-library.html">Work Library</a></li><li class=""><a href="artists.html">Artists</a></li><li class=""><a href="aftercare-contact.html">Aftercare</a></li><li class="current-menu-item"><a href="book-a-session.html">Book a Session</a></li></ul>
+    </nav>
+    <a class="header-cta" href="book-a-session.html">Book Session</a>
+  </div>
+</header>
+<main id="site-content" class="site-main">
+
+<section class="page-hero booking-hero" aria-labelledby="booking-title"><div class="section-shell page-hero-grid"><div><p class="eyebrow">Session request</p><h1 id="booking-title">Book the idea before the needle.</h1><p>This form prepares your project request for studio review. GitHub Pages is static, so the form opens a ready-made email draft instead of saving requests inside WordPress. It does not charge money, sell a slot, or lock a final design.</p></div><div class="quote-card"><strong>Before sending</strong><p>Be specific. The better the request, the faster the quote: style, placement, size, references, budget, and preferred dates.</p></div></div></section>
+<section class="section booking-flow" aria-labelledby="flow-title"><div class="section-shell"><div class="section-head compact-head"><p class="eyebrow">How booking works</p><h2 id="flow-title">Three clean steps.</h2></div><div class="flow-grid"><article><span>01</span><h3>Send the request</h3><p>Tell the studio what you want, where it goes, how large it is, and how much detail you expect.</p></article><article><span>02</span><h3>Artist review</h3><p>The artist checks if the project fits the placement, budget, skin area, and long-term readability.</p></article><article><span>03</span><h3>Quote and schedule</h3><p>If accepted, the studio replies with a price route, deposit information, and appointment options.</p></article></div></div></section>
+<section class="section booking-section" id="session-request" aria-labelledby="form-title"><div class="section-shell booking-layout"><aside class="booking-aside"><p class="eyebrow">No online checkout</p><h2 id="form-title">Session request form.</h2><p>Deposits, final quotes, and exact timing are handled directly after review.</p><div class="booking-note"><strong>Static GitHub version:</strong><span>The form creates an email draft addressed to booking@predatortattoostudio.com. For real inbox delivery without mail client, connect Formspree, Netlify Forms, or another form backend.</span></div></aside>
+<div class="booking-form-card"><div class="form-alert success" data-form-success hidden><strong>Request prepared.</strong> Your email draft should open now. Send it from your mail app to complete the request.</div><form class="booking-form" data-booking-form>
+  <div class="form-step-title"><span>01</span><h3>Client details</h3></div><div class="form-grid two"><label>Full name *<input type="text" name="Full name" required autocomplete="name"></label><label>Email *<input type="email" name="Email" required autocomplete="email"></label><label>Phone / WhatsApp<input type="text" name="Phone" autocomplete="tel"></label><label>Preferred contact time<input type="text" name="Preferred contact time" placeholder="Example: weekdays after 5 PM"></label></div>
+  <div class="form-step-title"><span>02</span><h3>Tattoo direction</h3></div><div class="form-grid two"><label>Tattoo style<select name="Tattoo style"><option>Blackwork</option><option>Ornamental</option><option>Fine Line</option><option>Animal / Mythic</option><option>Botanical</option><option>Traditional Color</option><option>Cover-Up</option><option>Not sure yet</option></select></label><label>Project scale<select name="Project scale"><option>Tiny / Micro</option><option>Small</option><option>Medium</option><option>Large</option><option>Half Sleeve</option><option>Full Sleeve</option><option>Back / Chest / Torso</option><option>Premium Day Session</option></select></label><label>Body placement<input type="text" name="Body placement" placeholder="Forearm, thigh, ribs, back, calf..."></label><label>Body side<select name="Body side"><option>Not important</option><option>Left</option><option>Right</option><option>Center</option><option>Both sides</option></select></label><label>Approximate size<input type="text" name="Approximate size" placeholder="Example: 10 cm, palm-size, half forearm"></label><label>Budget range<select name="Budget"><option>$120-$250</option><option>$250-$500</option><option>$500-$900</option><option>$900-$1,500</option><option>$1,500+</option><option>Need a quote</option></select></label></div>
+  <div class="form-step-title"><span>03</span><h3>Schedule and references</h3></div><div class="form-grid two"><label>Preferred date<input type="date" name="Preferred date"></label><label>Preferred time<select name="Preferred time"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Flexible</option></select></label><label class="wide">Reference link<input type="url" name="Reference link" placeholder="Pinterest, Google Drive, Instagram, etc."></label></div>
+  <label class="wide idea-label">Tattoo idea *<textarea name="Tattoo idea" rows="7" required placeholder="Describe the concept, mood, symbols, must-have elements, things to avoid, existing tattoos near the area, and any cover-up details."></textarea></label>
+  <div class="confirm-boxes"><label><input type="checkbox" name="18+ confirmed" required> I confirm that I am 18+ and can provide valid ID.</label><label><input type="checkbox" name="Request only accepted" required> I understand this is a request only. Final quote, deposit, and scheduling are handled after artist review.</label></div>
+  <button class="btn btn-dark form-submit" type="submit">Prepare Email Request</button>
+</form></div></div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-shell">
+    <div class="footer-brand">
+      <img src="assets/images/predator-logo.png" alt="Predator Tattoo Studio" width="340" height="110">
+      <p>Luxury custom tattooing, private appointments, clear quotes, and work built to stay sharp.</p>
+    </div>
+    <div class="footer-block">
+      <h2>Studio</h2>
+      <p>Private Studio / Los Angeles / By appointment only</p>
+      <p><a href="mailto:booking@predatortattoostudio.com">booking@predatortattoostudio.com</a></p>
+      <p><a href="tel:+13235550198">+1 323 555 0198</a></p>
+      <p>@predator.tattoo.studio</p>
+    </div>
+    <div class="footer-block">
+      <h2>Navigate</h2>
+      <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="work-library.html">Work Library</a></li><li><a href="artists.html">Artists</a></li><li><a href="aftercare-contact.html">Aftercare</a></li><li><a href="book-a-session.html">Book a Session</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Predator Tattoo Studio.</span>
+    <span>No online checkout. Quotes and deposits are handled directly by the studio.</span>
+  </div>
+</footer>
+<div class="lightbox" data-lightbox hidden>
+  <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close image">×</button>
+  <img src="" alt="Selected tattoo work" data-lightbox-img>
+</div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
